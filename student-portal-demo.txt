@@ -1,0 +1,8 @@
+Student Name: T. Sai Pranathi
+Birth Date: 06/12/2004
+Gender: Female
+College:Aditya Degree College
+Course:BCA
+Suc No: 2358250077
+Sec: 04
+Roll No:55
